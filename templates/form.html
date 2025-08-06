@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Health Assistant</title>
+</head>
+<body>
+  <h2>Health Assistant Form</h2>
+  <form action="/submit" method="post">
+    <label>Name:</label><br>
+    <input type="text" name="name"><br><br>
+
+    <label>Age:</label><br>
+    <input type="number" name="age"><br><br>
+
+    <label>Weight (kg):</label><br>
+    <input type="number" name="weight"><br><br>
+
+    <label>Height (cm):</label><br>
+    <input type="number" name="height"><br><br>
+
+    <label>Health Issue:</label><br>
+    <select name="issue">
+      <option value="Heart">Heart</option>
+      <option value="Stomach">Stomach</option>
+      <option value="Diabetes">Diabetes</option>
+      <option value="Other">Other</option>
+    </select><br><br>
+
+    <label>Additional Info:</label><br>
+    <textarea name="description"></textarea><br><br>
+
+    <input type="submit" value="Submit">
+  </form>
+</body>
+</html>
